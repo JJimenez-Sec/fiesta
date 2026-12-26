@@ -1,0 +1,20 @@
+# auto: each player reads their own game language (Spanish or English). Or fix one: es, en.
+# Texts can be edited in the lang/ folder.
+language: auto
+
+# From 2 to 12.
+min-players: 2
+max-players: 12
+
+# Seconds to join after /fiesta start. A full party starts sooner.
+join-seconds: 30
+
+# Rounds in a party. They are never repeated, so no more than the games listed below.
+rounds: 5
+
+# Remove the ones you do not want.
+games: [colors, bomb, sumo, anvils, crumble, hidden, simon, spleef]
+
+# Commands players may use during a party, besides /fiesta. Everything else is blocked,
+# so nobody can sell or store party items.
+allowed-commands: [msg, tell, w, r, reply]

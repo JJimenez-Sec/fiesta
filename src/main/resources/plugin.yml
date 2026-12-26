@@ -1,0 +1,19 @@
+name: Fiesta
+version: "${version}"
+main: fiestaparty.FiestaPlugin
+api-version: "26.2"
+description: Quick party games that build their own arenas. Type /fiesta start and play.
+commands:
+  fiesta:
+    description: Start, join or leave a party
+    usage: /fiesta <start|join|leave|begin|stop|reload>
+permissions:
+  fiesta.play:
+    description: Join parties
+    default: true
+  fiesta.start:
+    description: Open a party and begin it early
+    default: op
+  fiesta.admin:
+    description: Stop parties, reload the configuration and use any command while playing
+    default: op
